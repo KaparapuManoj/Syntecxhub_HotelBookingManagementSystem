@@ -1,2 +1,4 @@
 # Syntecxhub_HotelBookingManagementSystem
-Hotel Booking Management System.java
+Hotel Booking Management System Develop a CLI application to manage hotel room bookings. Implement functionalities like booking, cancellation, and viewing available rooms. Use arrays or lists to store room data. Ensure proper handling of user inputs and edge cases 🏨 Hotel Booking Management System 🔹 1. Definition A CLI-based application used to manage hotel room bookings through a menu-driven interface. 🔹 2. Main Functions *View Rooms → Displays available and booked rooms *Book Room → Books a room if it is available *Cancel Booking → Cancels a booked room 🔹 3. Data Storage *Uses arrays or lists *Each room has a status: *Available *Booked 🔹 4. User Input Handling *Accepts user choices through menu *Validates room numbers and options 🔹 5. Edge Case Handling *Prevents booking already booked rooms *Prevents cancelling unbooked rooms *Handles invalid room numbers and choices 🔹 6. Working Flow *Display menu *User selects option *Perform operation *Repeat until exit 🔹 7. Conclusion A simple, efficient system for managing hotel room bookings with proper validation and user interaction.
+
+
